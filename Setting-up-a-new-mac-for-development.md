@@ -7,6 +7,7 @@ Obviously this repo is designed to make my terminal experience more enjoyable, a
 1. The .bashrc assumes homebrew is installed, so go get it [here](https://brew.sh/)
 1. Install [bash completion](https://www.simplified.guide/macos/bash-completion) while you're at it
 1. The .bashrc also expects you to have [nvm](https://github.com/creationix/nvm) installed, so do that
-1. Clone the repo, run the install command, should be gtg
+1. Clone the repo, run the install command in the readme
+1. Source the bashrc (easiest by closing and reopening terminal window), should be gtg
 
 Note: the git completion *should* work out of the box, but if not, install it manually 
