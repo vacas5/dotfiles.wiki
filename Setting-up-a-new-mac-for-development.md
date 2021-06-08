@@ -2,8 +2,9 @@ Obviously this repo is designed to make my terminal experience more enjoyable, a
 
 1. Configure keyboard, touchpad and mouse settings
 1. Download and install [iTerm2](https://www.iterm2.com/)
-1. Obviously I can't use any of this stuff if I can't clone the repo. So, in order to that I'll need to:
+1. Obviously I can't use any of this stuff if I can't clone the repo. So, in order to that I'll need to connect local git to github:
     * Install git via Xcode (prompted this by simply trying to run the git clone command in terminal)
+    * Add my new email address to Github profile
     * Generate a new ssh key for the machine and [connect it to github](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) _should I set a passphrase?_ 
 1. The .bashrc assumes homebrew is installed, so go get it [here](https://brew.sh/)
 1. Install [bash completion](https://www.simplified.guide/macos/bash-completion) while you're at it
