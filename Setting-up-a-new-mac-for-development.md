@@ -1,5 +1,6 @@
 Obviously this repo is designed to make my terminal experience more enjoyable, and I utilize primarily when setting up a new machine for work. However, there are a few things that must be done before I can make use of it.
 
+1. Configure keyboard, touchpad and mouse settings
 1. Download and install [iTerm2](https://www.iterm2.com/)
 1. Obviously I can't use any of this stuff if I can't clone the repo. So, in order to that I'll need to:
     * Install git via Xcode (prompted this by simply trying to run the git clone command in terminal)
